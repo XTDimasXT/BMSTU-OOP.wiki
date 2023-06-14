@@ -167,8 +167,7 @@ FirstBranch и SecondBranch хоть и родственные, но стати�
 
 - Таблица по умным указателям(скролить по горизонтали)
     
-    [[Умные указатели](https://www.notion.so/5031b829ba26468cb61dab58d58ed83e?pvs=21)](https://www.notion.so/5031b829ba26468cb61dab58d58ed83e?pvs=21)
-    
+![image](https://github.com/XTDimasXT/BMSTU-OOP/assets/46461209/d9807137-29d7-40f4-9fd8-260c939f385b)
 
 ---
 
