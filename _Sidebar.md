@@ -1,2 +1,2 @@
-[https://github.com/XTDimasXT/BMSTU-OOP/wiki/#1](WikiPage)
+[https://github.com/XTDimasXT/BMSTU-OOP/wiki/1.-Структура-программы-на-языках-C-и-C--.-Функции-C-и-C--.-Перегрузка-функций-в-C--.-Параметры-функций-по-умолчанию.-(IN-PROGRESS)](WikiPage)
 [https://github.com/XTDimasXT/BMSTU-OOP/wiki/#2](WikiPage)
