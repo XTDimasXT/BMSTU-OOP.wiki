@@ -264,8 +264,7 @@
         class D : public C
         {
         public:
-        //  static void g2(A& obj) ( obj.f1(); } // Error!!! Дружба 
-                                                    не наследуется
+            static void g2(A& obj) ( obj.f1(); } // Error!!! Дружба не наследуется
         };
         ```
         
